@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360' width='600' height='360'>
+  <rect width='600' height='360' fill='#eef2ff'/>
+  <rect x='30' y='24' width='540' height='312' rx='16' fill='#ffffff' stroke='#c7d2fe' stroke-width='2'/>
+  <rect x='50' y='44' width='140' height='30' rx='8' fill='#4361ee'/>
+  <text x='120' y='64' font-family='Poppins, Arial, sans-serif' font-size='14' font-weight='700' fill='#ffffff' text-anchor='middle'>RisetIn AI</text>
+  <rect x='50' y='92' width='220' height='220' rx='12' fill='#f8fafc' stroke='#e2e8f0'/>
+  <text x='70' y='124' font-family='Arial, sans-serif' font-size='14' font-weight='700' fill='#1e293b'>AI Research Matcher</text>
+  <rect x='70' y='142' width='180' height='14' rx='4' fill='#cbd5e1'/>
+  <rect x='70' y='166' width='140' height='14' rx='4' fill='#e2e8f0'/>
+  <rect x='70' y='198' width='180' height='92' rx='8' fill='#4361ee' fill-opacity='0.08'/>
+  <polyline points='85,270 115,245 145,255 180,220 225,210' fill='none' stroke='#4361ee' stroke-width='3' stroke-linecap='round'/>
+  <!-- Mobile Screen Mockup -->
+  <rect x='295' y='52' width='115' height='245' rx='16' fill='#0f172a'/>
+  <rect x='303' y='66' width='99' height='216' rx='10' fill='#f8fafc'/>
+  <rect x='313' y='80' width='79' height='36' rx='6' fill='#4361ee'/>
+  <rect x='313' y='126' width='79' height='48' rx='6' fill='#e0e7ff'/>
+  <rect x='313' y='184' width='79' height='48' rx='6' fill='#dbeafe'/>
+  <!-- Second Mobile Screen -->
+  <rect x='430' y='72' width='115' height='245' rx='16' fill='#1e293b'/>
+  <rect x='438' y='86' width='99' height='216' rx='10' fill='#ffffff'/>
+  <circle cx='487' cy='125' r='22' fill='#4361ee' fill-opacity='0.15'/>
+  <text x='487' y='131' font-family='Arial, sans-serif' font-size='13' font-weight='800' fill='#4361ee' text-anchor='middle'>94%</text>
+  <rect x='450' y='165' width='75' height='10' rx='4' fill='#cbd5e1'/>
+  <rect x='450' y='185' width='55' height='10' rx='4' fill='#e2e8f0'/>
+  <rect x='450' y='215' width='75' height='30' rx='6' fill='#4361ee'/>
+</svg>

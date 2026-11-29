@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 500' width='700' height='500'>
+  <defs>
+    <linearGradient id='g2' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#1e1b4b'/>
+      <stop offset='100%' stop-color='#312e81'/>
+    </linearGradient>
+  </defs>
+  <rect width='700' height='500' fill='url(#g2)'/>
+  <circle cx='350' cy='155' r='48' fill='#f0c8a8'/>
+  <path d='M302,145 Q305,95 350,95 Q395,95 398,145 Q375,120 350,122 Q325,120 302,145 Z' fill='#1e2029'/>
+  <path d='M255,440 L275,235 Q350,215 425,235 L445,440 Z' fill='#2b4c7e'/>
+  <circle cx='350' cy='265' r='18' fill='#eab308' stroke='#fef08a' stroke-width='3'/>
+  <rect x='95' y='285' width='215' height='115' rx='10' fill='#dc2626' stroke='#fecaca' stroke-width='2'/>
+  <text x='202' y='338' font-family='Poppins, Arial, sans-serif' font-size='18' font-weight='800' fill='#ffffff' text-anchor='middle'>FAVORITE POSTER</text>
+  <text x='202' y='366' font-family='Arial, sans-serif' font-size='12' fill='#fee2e2' text-anchor='middle'>Edutalk Fair 2026</text>
+  <rect x='390' y='285' width='215' height='115' rx='10' fill='#b45309' stroke='#fde68a' stroke-width='2'/>
+  <text x='497' y='338' font-family='Poppins, Arial, sans-serif' font-size='18' font-weight='800' fill='#ffffff' text-anchor='middle'>BRONZE MEDAL</text>
+  <text x='497' y='366' font-family='Arial, sans-serif' font-size='12' fill='#fef3c7' text-anchor='middle'>Edutalk Fair 2026</text>
+</svg>

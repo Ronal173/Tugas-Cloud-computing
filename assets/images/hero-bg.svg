@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080' width='1920' height='1080'>
+  <defs>
+    <linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0%' stop-color='#0b1a2e'/>
+      <stop offset='35%' stop-color='#1e3d59'/>
+      <stop offset='70%' stop-color='#3c6e82'/>
+      <stop offset='100%' stop-color='#0a0a1a'/>
+    </linearGradient>
+    <radialGradient id='sun' cx='50%' cy='46%' r='12%'>
+      <stop offset='0%' stop-color='#fff7d6' stop-opacity='0.95'/>
+      <stop offset='40%' stop-color='#ffd180' stop-opacity='0.45'/>
+      <stop offset='100%' stop-color='#ffd180' stop-opacity='0'/>
+    </radialGradient>
+    <linearGradient id='mtn1' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0%' stop-color='#64889c'/>
+      <stop offset='45%' stop-color='#2c4657'/>
+      <stop offset='100%' stop-color='#0c1421'/>
+    </linearGradient>
+  </defs>
+  <rect width='1920' height='1080' fill='url(#sky)'/>
+  <circle cx='960' cy='485' r='220' fill='url(#sun)'/>
+  <circle cx='320' cy='190' r='2' fill='#fff' opacity='0.7'/>
+  <circle cx='610' cy='140' r='1.5' fill='#fff' opacity='0.6'/>
+  <circle cx='1240' cy='160' r='2' fill='#fff' opacity='0.8'/>
+  <circle cx='1520' cy='210' r='1.5' fill='#fff' opacity='0.5'/>
+  <polygon points='0,1080 280,620 520,540 780,470 960,445 1160,480 1400,475 1680,580 1920,660 1920,1080' fill='url(#mtn1)'/>
+  <polygon points='780,470 960,445 1040,510 920,560 810,520' fill='#d9e6ec' opacity='0.45'/>
+  <polygon points='1160,480 1400,475 1520,560 1350,590 1220,540' fill='#d9e6ec' opacity='0.35'/>
+  <polygon points='0,1080 190,740 440,800 680,690 960,730 1280,680 1560,770 1920,710 1920,1080' fill='#0e1926' opacity='0.92'/>
+  <!-- Person silhouette -->
+  <g transform='translate(960, 640)'>
+    <ellipse cx='0' cy='-95' rx='22' ry='24' fill='#111827'/>
+    <path d='M-36,-65 Q0,-75 36,-65 L44,50 L28,50 L24,180 L6,180 L0,80 L-6,180 L-24,180 L-28,50 L-44,50 Z' fill='#1e293b'/>
+    <path d='M-34,-65 L0,-72 L34,-65 L38,42 L-38,42 Z' fill='#334155'/>
+  </g>
+  <!-- Left & Right Framing Trees -->
+  <path d='M0,0 L280,0 Q200,240 240,520 Q290,760 420,1080 L0,1080 Z' fill='#060c12'/>
+  <path d='M1920,0 L1620,0 Q1710,260 1670,540 Q1620,780 1500,1080 L1920,1080 Z' fill='#060c12'/>
+  <path d='M0,920 Q450,860 960,910 Q1450,860 1920,930 L1920,1080 L0,1080 Z' fill='#05090f'/>
+</svg>

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Personal Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-avatar">
+            <div class="avatar-icon">😊</div>
+        </div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ==================== HOME SECTION ==================== -->
+    <section id="home" class="section home-section">
+        <div class="home-bg">
+            <div class="home-overlay"></div>
+            <!-- Parallax layers for depth -->
+            <div class="parallax-stars"></div>
+        </div>
+        <div class="home-content">
+            <div class="home-hero-text">
+                <h1 class="glitch-text" data-text="Welcome">Welcome</h1>
+                <p class="hero-subtitle">Scroll down to explore my portfolio</p>
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="mouse-wheel"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section about-section">
+        <div class="about-bg-pattern"></div>
+        
+        <!-- About Hero -->
+        <div class="about-hero">
+            <div class="about-left">
+                <h2 class="about-title fade-in">
+                    <span class="gradient-text">Hi, I'm</span>
+                    <br>
+                    <span class="name-text">Ronaldo Ginting</span>
+                </h2>
+                <a href="#" class="btn btn-primary view-cv-btn fade-in">
+                    <i class="fas fa-file-alt"></i> View CV
+                </a>
+            </div>
+            
+            <div class="about-center">
+                <div class="profile-photo-container fade-in" id="profileContainer">
+                    <div class="profile-glow"></div>
+                    <img src="assets/images/profile.jpg" alt="Profile Photo" class="profile-photo" id="profilePhoto">
+                    <div class="profile-cursor-dot" id="profileCursorDot"></div>
+                </div>
+            </div>
+            
+            <div class="about-right">
+                <p class="about-description fade-in">
+                    Sebagai mahasiswa Fakultas Ilmu Komputer, saya berfokus pada pengembangan teknologi yang tidak hanya fungsional, tetapi juga menghadirkan pengalaman digital yang menarik dan berdampak.
+                </p>
+                <a href="#portfolio" class="btn btn-secondary view-projects-btn fade-in">
+                    <i class="fas fa-code"></i> View Projects
+                </a>
+            </div>
+        </div>
+
+        <!-- About Me Title -->
+        <div class="about-me-title">
+            <h2 class="section-title fade-in">About Me</h2>
+        </div>
+
+        <!-- Education & Experience -->
+        <div class="edu-exp-container">
+            <div class="edu-section fade-in">
+                <h3 class="subsection-title">Education</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Universitas Brawijaya</h4>
+                                <span class="timeline-date">2025 - Present</span>
+                            </div>
+                            <h5>Information Technology Education</h5>
+                            <p>Faculty of Computer Science (FILKOM UB) • Undergraduate</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>SMA Gunung Meriah</h4>
+                                <span class="timeline-date">2021 - 2024</span>
+                            </div>
+                            <h5>Teknik Komputer dan Jaringan</h5>
+                            <p>Vocational High School • TKJ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-section fade-in">
+                <h3 class="subsection-title">Experience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Google Indonesia</h4>
+                                <span class="timeline-date">2026</span>
+                            </div>
+                            <h5>Google Student Ambassador</h5>
+                            <p>Universitas Brawijaya • Ambassador</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Google Developer Groups on Ca...</h4>
+                                <span class="timeline-date">2025-2026</span>
+                            </div>
+                            <h5>Member</h5>
+                            <p>Universitas Brawijaya • Community</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Hology 9.0</h4>
+                                <span class="timeline-date">2026</span>
+                            </div>
+                            <h5>Staff Technology | UI/UX Designer</h5>
+                            <p>FILKOM UB • Committee</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Faculty of Computer Science (FILKOM) UB</h4>
+                                <span class="timeline-date">2026</span>
+                            </div>
+                            <h5>Teaching Assistant: Basic Programming of Java</h5>
+                            <p>FILKOM UB • Academic</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">5</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>FILKOM UB</h4>
+                                <span class="timeline-date">2026</span>
+                            </div>
+                            <h5>Pemateri Pemrograman Dasar Java</h5>
+                            <p>FILKOM UB • Speaker</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">6</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>Raion Internship</h4>
+                                <span class="timeline-date">2026</span>
+                            </div>
+                            <h5>UI/UX Designer</h5>
+                            <p>Malang • Internship</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-number">7</div>
+                        <div class="timeline-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h4>PT Cubiespot Pilar Data Nusantara</h4>
+                                <span class="timeline-date">2023</span>
+                            </div>
+                            <h5>Network Management</h5>
+                            <p>Pasuruan • Internship</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Portfolio Summary Cards -->
+        <div class="portfolio-summary fade-in">
+            <div class="summary-card">
+                <div class="folder-icon">
+                    <i class="fas fa-folder-open"></i>
+                </div>
+                <div class="summary-info">
+                    <span class="summary-count">6</span>
+                    <span class="summary-label">Projects</span>
+                </div>
+                <span class="summary-dots">•••</span>
+            </div>
+            <div class="summary-card">
+                <div class="folder-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="summary-info">
+                    <span class="summary-count">6</span>
+                    <span class="summary-label">Certificates</span>
+                </div>
+                <span class="summary-dots">•••</span>
+            </div>
+            <div class="summary-card">
+                <div class="folder-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <div class="summary-info">
+                    <span class="summary-count">5</span>
+                    <span class="summary-label">Awards</span>
+                </div>
+                <span class="summary-dots">•••</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO SECTION ==================== -->
+    <section id="portfolio" class="section portfolio-section">
+        <div class="portfolio-bg-pattern"></div>
+        
+        <h2 class="section-title-large fade-in">PORTOFOLIO</h2>
+        <p class="section-subtitle fade-in">Portofolio</p>
+        
+        <!-- Portfolio Tabs -->
+        <div class="portfolio-tabs fade-in">
+            <button class="tab-btn active" data-tab="projects">
+                <i class="fas fa-code"></i>
+                <span>Projects</span>
+            </button>
+            <button class="tab-btn" data-tab="certificates">
+                <i class="fas fa-certificate"></i>
+                <span>Certificates</span>
+            </button>
+            <button class="tab-btn" data-tab="awards">
+                <i class="fas fa-trophy"></i>
+                <span>Awards</span>
+            </button>
+        </div>
+
+        <!-- Projects Tab -->
+        <div class="tab-content active" id="projects">
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="changeSlide('projects', -1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project1.svg" alt="IT Project Exhibition">
+                        </div>
+                        <h3>IT Project Exhibition</h3>
+                        <p>Sistem digital terintegrasi yang menghubungkan rumah sakit, dan apotek dalam satu platform.</p>
+                        <a href="#" class="btn btn-details">Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project2.svg" alt="RisetIn">
+                        </div>
+                        <h3>RisetIn</h3>
+                        <p>RisetIn adalah platform digital berbasis AI yang mempercepat proses hilirisasi penelitian.</p>
+                        <a href="#" class="btn btn-details">Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project3.svg" alt="Luma APPS">
+                        </div>
+                        <h3>Luma APPS</h3>
+                        <p>Aplikasi personal assistant yang membantu mahasiswa mengelola kehidupan kampus secara menyeluruh.</p>
+                        <a href="#" class="btn btn-details">Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project4.svg" alt="OceanCart">
+                        </div>
+                        <h3>OceanCart</h3>
+                        <p>OceanCart adalah marketplace Hasil Laut yang menghubungkan Nelayan dan Pembeli secara langsung.</p>
+                        <a href="#" class="btn btn-details">Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="changeSlide('projects', 1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Certificates Tab -->
+        <div class="tab-content" id="certificates">
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="changeSlide('certificates', -1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track">
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/cert1.svg" alt="Certificate 1">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/cert2.svg" alt="Certificate 2">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/cert3.svg" alt="Certificate 3">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/cert4.svg" alt="Certificate 4">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/cert5.svg" alt="Certificate 5">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/cert6.svg" alt="Certificate 6">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="changeSlide('certificates', 1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Awards Tab -->
+        <div class="tab-content" id="awards">
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="changeSlide('awards', -1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track">
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/award1.svg" alt="Award 1">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/award2.svg" alt="Award 2">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/award3.svg" alt="Award 3">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/award4.svg" alt="Award 4">
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="assets/images/award5.svg" alt="Award 5">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="changeSlide('awards', 1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Gallery Scatter -->
+        <div class="gallery-scatter fade-in">
+            <div class="scatter-img" style="--rotate: -8deg; --x: -10%; --y: 5%">
+                <img src="assets/images/gallery1.svg" alt="Gallery 1">
+            </div>
+            <div class="scatter-img" style="--rotate: 5deg; --x: 60%; --y: -5%">
+                <img src="assets/images/gallery2.svg" alt="Gallery 2">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-bg-pattern"></div>
+        
+        <div class="contact-container">
+            <!-- Left: Contact Form -->
+            <div class="contact-left fade-in">
+                <h3 class="contact-intro">Ada yang ingin didiskusikan? Langsung kirim pesan aja ya..!</h3>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-comment"></i>
+                        <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-send">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                </form>
+
+                <!-- Find Me -->
+                <div class="find-me">
+                    <h4>Find Me</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                            <div class="social-info">
+                                <span class="social-name">Let's Connect</span>
+                                <span class="social-sub">on Linkedin</span>
+                            </div>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                            <div class="social-info">
+                                <span class="social-name">Instagram</span>
+                                <span class="social-sub">@username</span>
+                            </div>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                            <div class="social-info">
+                                <span class="social-name">GitHub</span>
+                                <span class="social-sub">@username</span>
+                            </div>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                            <div class="social-info">
+                                <span class="social-name">TikTok</span>
+                                <span class="social-sub">@username</span>
+                            </div>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <!-- Profile Image -->
+                    <div class="contact-profile-img">
+                        <img src="assets/images/profile-contact.svg" alt="Profile">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Comment Section -->
+            <div class="contact-right fade-in">
+                <form class="comment-form" id="commentForm">
+                    <div class="form-group">
+                        <label>Nama</label>
+                        <input type="text" placeholder="Masukkan nama kamu" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Komentar</label>
+                        <textarea placeholder="Tulis komentar kamu di sini..." rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Foto Profil <em>(opsional)</em></label>
+                        <div class="file-upload">
+                            <i class="fas fa-image"></i>
+                            <span>Choose Profile Photo</span>
+                            <input type="file" accept="image/*">
+                            <small>Max file size: 5MB</small>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-comment">
+                        <i class="fas fa-paper-plane"></i> Kirim Komentar
+                    </button>
+                </form>
+
+                <!-- Comments List -->
+                <div class="comments-section">
+                    <h4><i class="fas fa-comments"></i> Komentar (<span id="commentCount">5</span>)</h4>
+                    <div class="comments-list" id="commentsList">
+                        <div class="comment-item">
+                            <div class="comment-avatar"><i class="fas fa-user-circle"></i></div>
+                            <div class="comment-body">
+                                <div class="comment-header">
+                                    <strong>zahra</strong>
+                                    <span>Oct 29, 2026</span>
+                                </div>
+                                <p>izin buat jadi referensi ya kak</p>
+                            </div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-avatar"><i class="fas fa-user-circle"></i></div>
+                            <div class="comment-body">
+                                <div class="comment-header">
+                                    <strong>laurala</strong>
+                                    <span>Oct 26, 2026</span>
+                                </div>
+                                <p>keren bang</p>
+                            </div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-avatar"><i class="fas fa-user-circle"></i></div>
+                            <div class="comment-body">
+                                <div class="comment-header">
+                                    <strong>jeje</strong>
+                                    <span>Oct 25, 2026</span>
+                                </div>
+                                <p>izin buat refrensi</p>
+                            </div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-avatar"><i class="fas fa-user-circle"></i></div>
+                            <div class="comment-body">
+                                <div class="comment-header">
+                                    <strong>Nisaa</strong>
+                                    <span>Oct 24, 2026</span>
+                                </div>
+                                <p>Izin Buat Refensi, muncul di fyp kak. btw keren bang peter portofolio nya</p>
+                            </div>
+                        </div>
+                        <div class="comment-item">
+                            <div class="comment-avatar"><i class="fas fa-user-circle"></i></div>
+                            <div class="comment-body">
+                                <div class="comment-header">
+                                    <strong>rapael</strong>
+                                    <span>Oct 24, 2026</span>
+                                </div>
+                                <p>kerenn king</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Portfolio™. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
